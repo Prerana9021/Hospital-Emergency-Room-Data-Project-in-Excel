@@ -87,7 +87,7 @@ These are descriptive observations from the screenshot, not conclusions about ca
 hospital-er-dashboard/
 
 ├── images/
-│   └── hospital_dashboard.webp
+│   └── hospital_dashboard.webp.png
 │
 ├── data/
 │   └── Hospital Emergency Room Data.csv
