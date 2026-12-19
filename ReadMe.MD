@@ -6,7 +6,7 @@ The dashboard provides a monthly view of emergency-room activity and includes ye
 
 
 
-![Hospital Emergency Room Dashboard](images/hospital_dashboard.webp)
+![Hospital Emergency Room Dashboard](images/hospital_dashboard.webp.png)
 
 ## Project Objectives
 
