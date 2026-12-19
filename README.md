@@ -8,6 +8,7 @@ I have created an interactive Hospital Emergency Room Dashboard in Excel to anal
 
 Dashboard Preview
 
+<img width="658" height="226" alt="Hospital_dashboard" src="https://github.com/user-attachments/assets/b55b13f3-e88e-40f5-bdb2-ec2e022028b9" />
 
 
 Dashboard Features
